@@ -7,9 +7,9 @@
     "version":  "3.111.0.0",
     "sourceRepository":  "servicesathe-eng/Taikeron-App",
     "sourceRepositoryCanonical":  "servicesathe-eng/Taikeron-Dev",
-    "sourceCommit":  "d249a068646934844cacb81aee104097f739ed4b",
-    "builtAt":  "2026-11-29T06:42:57.7771027Z",
-    "publishedAt":  "2026-11-29T06:42:57.7771027Z",
+    "sourceCommit":  "6e3746535b46b25cd216b802b753a1edb6404d77",
+    "builtAt":  "2026-11-29T13:18:32.2883691Z",
+    "publishedAt":  "2026-11-29T13:18:32.2883691Z",
     "notes":  "Taikeron App 3.111.0.0",
     "platforms":  {
                       "android-universal":  {
