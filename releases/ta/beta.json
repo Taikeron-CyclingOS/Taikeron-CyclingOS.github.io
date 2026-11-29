@@ -4,28 +4,28 @@
     "product":  "TA",
     "channel":  "beta",
     "available":  true,
-    "version":  "3.110.1.7",
+    "version":  "3.111.0.0",
     "sourceRepository":  "servicesathe-eng/Taikeron-App",
     "sourceRepositoryCanonical":  "servicesathe-eng/Taikeron-Dev",
-    "sourceCommit":  "40e823be66a3bdbefab24b2e0a7f05ee8794f2b2",
-    "builtAt":  "2026-11-28T17:27:13.3109290Z",
-    "publishedAt":  "2026-11-28T17:27:13.3109290Z",
-    "notes":  "Taikeron App 3.110.1.7",
+    "sourceCommit":  "d249a068646934844cacb81aee104097f739ed4b",
+    "builtAt":  "2026-11-29T06:42:57.7771027Z",
+    "publishedAt":  "2026-11-29T06:42:57.7771027Z",
+    "notes":  "Taikeron App 3.111.0.0",
     "platforms":  {
                       "android-universal":  {
-                                                "fileName":  "Taikeron_App_3.110.1.7.apk",
-                                                "url":  "https://taikeron-cyclingos.github.io/releases/ta/downloads/beta/Taikeron_App_3.110.1.7.apk",
-                                                "fallbackUrl":  "https://github.com/Taikeron-CyclingOS/Taikeron-CyclingOS.github.io/releases/download/ta-3.110.1.7-beta/Taikeron_App_3.110.1.7.apk",
-                                                "bytes":  13133788,
-                                                "sha256":  "5c7de0036937154327ad8d0e0147b549d05aac30c8cc9351fcee3ebc561d21bc",
+                                                "fileName":  "Taikeron_App_3.111.0.0.apk",
+                                                "url":  "https://taikeron-cyclingos.github.io/releases/ta/downloads/beta/Taikeron_App_3.111.0.0.apk",
+                                                "fallbackUrl":  "https://github.com/Taikeron-CyclingOS/Taikeron-CyclingOS.github.io/releases/download/ta-3.111.0.0-beta/Taikeron_App_3.111.0.0.apk",
+                                                "bytes":  13178844,
+                                                "sha256":  "d5603dfdd5100701951dd80a3fe4e9632dd26229901382d04f1ef42b6195909b",
                                                 "signingCertificateSha256":  "8fac8f588d1c817661946c4e067689a28e78bc45faf19395904aedcd3b0f22d1"
                                             },
                       "android-apk":  {
-                                          "fileName":  "Taikeron_App_3.110.1.7.apk",
-                                          "url":  "https://taikeron-cyclingos.github.io/releases/ta/downloads/beta/Taikeron_App_3.110.1.7.apk",
-                                          "fallbackUrl":  "https://github.com/Taikeron-CyclingOS/Taikeron-CyclingOS.github.io/releases/download/ta-3.110.1.7-beta/Taikeron_App_3.110.1.7.apk",
-                                          "bytes":  13133788,
-                                          "sha256":  "5c7de0036937154327ad8d0e0147b549d05aac30c8cc9351fcee3ebc561d21bc",
+                                          "fileName":  "Taikeron_App_3.111.0.0.apk",
+                                          "url":  "https://taikeron-cyclingos.github.io/releases/ta/downloads/beta/Taikeron_App_3.111.0.0.apk",
+                                          "fallbackUrl":  "https://github.com/Taikeron-CyclingOS/Taikeron-CyclingOS.github.io/releases/download/ta-3.111.0.0-beta/Taikeron_App_3.111.0.0.apk",
+                                          "bytes":  13178844,
+                                          "sha256":  "d5603dfdd5100701951dd80a3fe4e9632dd26229901382d04f1ef42b6195909b",
                                           "signingCertificateSha256":  "8fac8f588d1c817661946c4e067689a28e78bc45faf19395904aedcd3b0f22d1"
                                       }
                   }
