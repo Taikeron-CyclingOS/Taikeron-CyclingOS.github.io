@@ -3,14 +3,14 @@
     "schemaVersion":  "1.0.0",
     "product":  "TL",
     "channel":  "beta",
-    "version":  "2.410.0.4",
+    "version":  "2.411.0.0",
     "platform":  "windows-x64",
-    "publishedAt":  "2026-11-26T12:02:32.9392417Z",
+    "publishedAt":  "2026-11-29T14:18:48.0165800Z",
     "sourceRepository":  "servicesathe-eng/Taikeron-Ecosystem",
-    "sourceCommit":  "33188d8008b5bff8038e0a6405c3e54762421f9d",
-    "packageSha256":  "22af679d6c5c9d6b22b76dbb1c2fd3ba9bf6b40893b92ba5efd8053643a64926",
+    "sourceCommit":  "8d865e839b5cdf13063502f77376612527d45389",
+    "packageSha256":  "21b8b66060601c16c1baadf73c9b52c17466dd9e4bf78577b065df33815fa7dd",
     "fileCount":  23,
-    "totalBytes":  322848389,
+    "totalBytes":  323844766,
     "files":  [
                   {
                       "path":  "chrome_100_percent.pak",
@@ -79,8 +79,8 @@
                   },
                   {
                       "path":  "resources/app.asar",
-                      "bytes":  7029033,
-                      "sha256":  "3a2ef5e0d16ca7136f458905e92bd554b886240c2882fcf62fe407084bdb3668"
+                      "bytes":  8025410,
+                      "sha256":  "27d1fb2fadcc89a8d324ef9db534ece0e93c8d5633d62b38096556c31810b35d"
                   },
                   {
                       "path":  "resources/app.asar.unpacked/electron/pist/personal-cpu-integrity-worker.js",
@@ -90,7 +90,7 @@
                   {
                       "path":  "resources/elevate.exe",
                       "bytes":  122120,
-                      "sha256":  "8be4e32de8bbd99dc0c21abcd16ab8be8cf6cbe18b3ca9e14c678b175db8c42c"
+                      "sha256":  "8d6b5e5cae7a9b4dfd70414050562b49d7d1d5edb3de2f43b8a0f83c33629499"
                   },
                   {
                       "path":  "resources/personal-training-runtime/NOT_INSTALLED.txt",
@@ -105,7 +105,7 @@
                   {
                       "path":  "Taikeron.exe",
                       "bytes":  225500424,
-                      "sha256":  "c4c0e0d247f64ffbcc11a4d8f643ae3931f4eeacc6be082ff4409046db0e82cc"
+                      "sha256":  "1064f85d02bde6afe5b47d870c2fa585b2dfeafcbf35bf86f1f9273ac6908b02"
                   },
                   {
                       "path":  "v8_context_snapshot.bin",
