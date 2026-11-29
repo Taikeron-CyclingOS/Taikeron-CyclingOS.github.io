@@ -1,11 +1,29 @@
-{
-  "format": "taikeron_release_manifest",
-  "schemaVersion": "1.0.0",
-  "product": "TMB",
-  "channel": "beta",
-  "available": false,
-  "version": "0.5.8",
-  "publishedAt": "",
-  "notes": "Canal bêta TMB prêt. Aucune build publique bêta n’est encore publiée.",
-  "platforms": {}
+﻿{
+    "format":  "taikeron_release_manifest",
+    "schemaVersion":  "1.0.0",
+    "product":  "TMB",
+    "channel":  "beta",
+    "available":  true,
+    "version":  "1.0.0",
+    "publishedAt":  "2026-11-29T15:21:25.5100796Z",
+    "notes":  "Taikeron Map Builder 1.0.0",
+    "source":  {
+                   "repository":  "servicesathe-eng/Taikeron-Ecosystem",
+                   "subtree":  "TMB",
+                   "commit":  "522e4cdcb68ceb7931ee189f79b74b4af841a34a"
+               },
+    "platforms":  {
+                      "windows-x64-portable":  {
+                                                   "fileName":  "Taikeron_Map_Builder_1.0.0_Portable.exe",
+                                                   "url":  "https://github.com/Taikeron-CyclingOS/Taikeron-CyclingOS.github.io/releases/download/tmb-1.0.0/Taikeron_Map_Builder_1.0.0_Portable.exe",
+                                                   "sha256":  "9bdb7c40ee5bd813eb0dce55dea2e84fe47526cbb84d389bb80b1429732ca076",
+                                                   "bytes":  89742848
+                                               },
+                      "windows-x64-nsis":  {
+                                               "fileName":  "Taikeron_Map_Builder_1.0.0_Setup.exe",
+                                               "url":  "https://github.com/Taikeron-CyclingOS/Taikeron-CyclingOS.github.io/releases/download/tmb-1.0.0/Taikeron_Map_Builder_1.0.0_Setup.exe",
+                                               "sha256":  "180e5d0cae4f367175e96d53f8b5198a4b2a001189b5bdc3a88e471bb3766d6f",
+                                               "bytes":  99725192
+                                           }
+                  }
 }
