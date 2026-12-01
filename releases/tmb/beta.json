@@ -4,26 +4,26 @@
     "product":  "TMB",
     "channel":  "beta",
     "available":  true,
-    "version":  "1.1.0",
-    "publishedAt":  "2026-12-01T17:30:54.9354684Z",
-    "notes":  "Taikeron Map Builder 1.1.0",
+    "version":  "1.2.0",
+    "publishedAt":  "2026-12-01T19:59:56.9689100Z",
+    "notes":  "Taikeron Map Builder 1.2.0",
     "source":  {
                    "repository":  "servicesathe-eng/Taikeron-Ecosystem",
                    "subtree":  "TMB",
-                   "commit":  "a725caa84563fc22232e756a7d42fd2436e43ded"
+                   "commit":  "9cdd6272402228215214e7a9474206e192109d1a"
                },
     "platforms":  {
                       "windows-x64-portable":  {
-                                                   "fileName":  "Taikeron_Map_Builder_1.1.0_Portable.exe",
-                                                   "url":  "https://github.com/Taikeron-CyclingOS/Taikeron-CyclingOS.github.io/releases/download/tmb-1.1.0/Taikeron_Map_Builder_1.1.0_Portable.exe",
-                                                   "sha256":  "7689df1abe68b63365a5d4131123706cfa0f5110e38ed10acb51d95a14ac3304",
-                                                   "bytes":  89762208
+                                                   "fileName":  "Taikeron_Map_Builder_1.2.0_Portable.exe",
+                                                   "url":  "https://github.com/Taikeron-CyclingOS/Taikeron-CyclingOS.github.io/releases/download/tmb-1.2.0/Taikeron_Map_Builder_1.2.0_Portable.exe",
+                                                   "sha256":  "2849e13dcc3e26d5293709d494f3fde3a2f0fb58174ad7ace2ce2c58b062e63d",
+                                                   "bytes":  89762648
                                                },
                       "windows-x64-nsis":  {
-                                               "fileName":  "Taikeron_Map_Builder_1.1.0_Setup.exe",
-                                               "url":  "https://github.com/Taikeron-CyclingOS/Taikeron-CyclingOS.github.io/releases/download/tmb-1.1.0/Taikeron_Map_Builder_1.1.0_Setup.exe",
-                                               "sha256":  "544c1a70e245af1a792a7656c26c17dc77f64d819010a35bbb7d2a579663054e",
-                                               "bytes":  99730328
+                                               "fileName":  "Taikeron_Map_Builder_1.2.0_Setup.exe",
+                                               "url":  "https://github.com/Taikeron-CyclingOS/Taikeron-CyclingOS.github.io/releases/download/tmb-1.2.0/Taikeron_Map_Builder_1.2.0_Setup.exe",
+                                               "sha256":  "e300c77302ba575b411d47f4012ae447934f19ff8e91e52d7a137572b4abaeb2",
+                                               "bytes":  99732832
                                            }
                   }
 }
