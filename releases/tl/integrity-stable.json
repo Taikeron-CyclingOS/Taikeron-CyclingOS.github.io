@@ -3,12 +3,14 @@
     "schemaVersion":  "1.0.0",
     "product":  "TL",
     "channel":  "stable",
-    "version":  "2.404.5.8",
+    "version":  "2.412.1.0",
     "platform":  "windows-x64",
-    "publishedAt":  "2026-11-12T13:21:30.6354544Z",
-    "packageSha256":  "ab55957776cd507bac5c33e106bf54f4a83e5ab6af67e2cb4e12ef7618c70851",
-    "fileCount":  21,
-    "totalBytes":  319260008,
+    "publishedAt":  "2026-12-02T16:24:46.2532604Z",
+    "sourceRepository":  "servicesathe-eng/Taikeron-Ecosystem",
+    "sourceCommit":  "5b90353fe4a328deaf8a081f4b4fae6eb28459a4",
+    "packageSha256":  "6565cb15e3567331aba74351952f81144849ec128cf2af312ec7db73082e30a5",
+    "fileCount":  23,
+    "totalBytes":  324563425,
     "files":  [
                   {
                       "path":  "chrome_100_percent.pak",
@@ -77,13 +79,23 @@
                   },
                   {
                       "path":  "resources/app.asar",
-                      "bytes":  3442033,
-                      "sha256":  "e44470a5376a48a08b7433ee8a70a682cc72fd91a1d20d6cd091416fc1bfcbb3"
+                      "bytes":  8744069,
+                      "sha256":  "cf9d59623334db0f822df8ab7bafe52b8ac03fd38def767b76156b14440acf50"
+                  },
+                  {
+                      "path":  "resources/app.asar.unpacked/electron/pist/personal-cpu-integrity-worker.js",
+                      "bytes":  1097,
+                      "sha256":  "3ed11ce7af6b49ba95b9e19d4bc58e4b083853d42824ca726a96cf06daf8b796"
                   },
                   {
                       "path":  "resources/elevate.exe",
                       "bytes":  122120,
-                      "sha256":  "51d67b84f32b998d2c838849475f142038dd3ff078fe9483a728a5ad9e4ed35e"
+                      "sha256":  "6175a7eddfc0c352b696ba187328180828f6511596acd267a7a1c09db252903a"
+                  },
+                  {
+                      "path":  "resources/personal-training-runtime/NOT_INSTALLED.txt",
+                      "bytes":  284,
+                      "sha256":  "6640d2adcf614a267198dce67228d7ce90bcd8e93d8366f7430fb96ce83f2b12"
                   },
                   {
                       "path":  "snapshot_blob.bin",
@@ -93,7 +105,7 @@
                   {
                       "path":  "Taikeron.exe",
                       "bytes":  225500424,
-                      "sha256":  "443c2b072de53cdbb5d25a6168b5abc72c3f58c87688c7d1c6709e7ef752d510"
+                      "sha256":  "016e2992d7c2db5bb03453486ac40b167f5663f78b83deb69ee0740660116c78"
                   },
                   {
                       "path":  "v8_context_snapshot.bin",

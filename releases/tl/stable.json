@@ -4,17 +4,19 @@
     "product":  "TL",
     "channel":  "stable",
     "available":  true,
-    "version":  "2.404.5.8",
-    "publishedAt":  "2026-11-12T13:21:30.6387584Z",
-    "notes":  "Taikeron 2.404.5.8",
+    "version":  "2.412.1.0",
+    "publishedAt":  "2026-12-02T16:24:46.2630227Z",
+    "notes":  "Taikeron 2.412.1.0",
+    "sourceRepository":  "servicesathe-eng/Taikeron-Ecosystem",
+    "sourceCommit":  "5b90353fe4a328deaf8a081f4b4fae6eb28459a4",
     "distribution":  "launcher-managed",
     "directWebsiteDownload":  false,
     "platforms":  {
                       "windows-x64":  {
-                                          "fileName":  "Taikeron-2.404.5.8-Setup-x64.exe",
-                                          "url":  "https://github.com/Taikeron-CyclingOS/Taikeron-CyclingOS.github.io/releases/download/tl-2.404.5.8/Taikeron-2.404.5.8-Setup-x64.exe",
-                                          "sha256":  "ab55957776cd507bac5c33e106bf54f4a83e5ab6af67e2cb4e12ef7618c70851",
-                                          "bytes":  91871816
+                                          "fileName":  "Taikeron-2.412.1.0-Setup-x64.exe",
+                                          "url":  "https://github.com/Taikeron-CyclingOS/Taikeron-CyclingOS.github.io/releases/download/tl-2.412.1.0/Taikeron-2.412.1.0-Setup-x64.exe",
+                                          "sha256":  "6565cb15e3567331aba74351952f81144849ec128cf2af312ec7db73082e30a5",
+                                          "bytes":  92767080
                                       }
                   }
 }
